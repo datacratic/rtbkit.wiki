@@ -31,4 +31,4 @@ To streamline any [CLA](http://rtbkit.org/site/contributions#CLA) related issues
 
 ## Follow up ##
 
-While not ideal, pull requests do occasionally get forgotten. When this happens, a gentle reminder is usually needed to move the process along.
+While not ideal, pull requests do occasionally get forgotten. When this happens, a gentle reminder is usually needed to move the process along. Additionally, if you decide to close your pull request, please drop a quick note to explain why. This gives us to useful signals to improve our interaction with the community.
