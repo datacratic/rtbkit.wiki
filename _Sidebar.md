@@ -1,9 +1,9 @@
-##Table of Contents
+## Table of Contents
 
 * [[What is RTBkit?]]
 * [[Roadmap]]
 
-###Developer Documentation
+### Developer Documentation
 * [[Getting Started]]
 * [[Pull Request Guidelines]]
 * [[Demo Stack]]
@@ -11,7 +11,7 @@
 * [[Integration Endpoints]]
     * [[Standard Ad Server Protocol]]
 
-###System Description
+### System Description
 * [[Architecture]]
 * [[Bid Request Lifecycle]]
 * [[Exchange Connectors]]
@@ -24,7 +24,7 @@
     * [[Banker Database|Banker-Database]]
     * [[Pacing]]
 
-###Tutorials
+### Tutorials
 * [[How to write an exchange connector]]
     * [[Overview of Developing an Exchange Connector]]
     * [[How to configure an Exchange Connector]]
@@ -39,14 +39,14 @@
     * [[Graphite Keys]]
     * [[Using Graphite Keys to Trace Traffic]]
 
-###Internals
+### Internals
 * [[ZMQ Endpoints]]
 
-###Design Proposals
+### Design Proposals
 * [[Filtering Framework Proposal]]
 * [[Sparse Matrix Filtering]]
 * [[Improve support for UTF-8]]
 
 
-###Utilities
+### Utilities
 * [[Tools and Scripts]]
